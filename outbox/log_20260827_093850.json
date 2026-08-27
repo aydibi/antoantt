@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-08-27T09:38:50.345245",
+  "student_id": "SV001",
+  "event_count": 2,
+  "payload": [
+    "[09:37:59] ĐÃ DỪNG GHI LOG",
+    "\n[--- CHU KỲ XỬ LÝ 09:38:20 ---]\n[09:38:20] Đã đến thời điểm xử lý log\n[09:38:20] Destination: SIMULATED_SERVER\n[09:38:20] 1 events would be transmitted\n[09:38:20] Đã lưu vào outbox: log_20260827_093820.json\n"
+  ],
+  "processed_at": "09:38:50"
+}

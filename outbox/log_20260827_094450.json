@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-08-27T09:44:50.353210",
+  "student_id": "SV001",
+  "event_count": 21,
+  "payload": [
+    "[09:37:59] ĐÃ DỪNG GHI LOG",
+    "\n[--- CHU KỲ XỬ LÝ 09:38:20 ---]\n[09:38:20] Đã đến thời điểm xử lý log\n[09:38:20] Destination: SIMULATED_SERVER\n[09:38:20] 1 events would be transmitted\n[09:38:20] Đã lưu vào outbox: log_20260827_093820.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:38:50 ---]\n[09:38:50] Đã đến thời điểm xử lý log\n[09:38:50] Destination: SIMULATED_SERVER\n[09:38:50] 2 events would be transmitted\n[09:38:50] Đã lưu vào outbox: log_20260827_093850.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:39:20 ---]\n[09:39:20] Đã đến thời điểm xử lý log\n[09:39:20] Destination: SIMULATED_SERVER\n[09:39:20] 3 events would be transmitted\n[09:39:20] Đã lưu vào outbox: log_20260827_093920.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:39:50 ---]\n[09:39:50] Đã đến thời điểm xử lý log\n[09:39:50] Destination: SIMULATED_SERVER\n[09:39:50] 4 events would be transmitted\n[09:39:50] Đã lưu vào outbox: log_20260827_093950.json\n",
+    "[09:40:16] ĐÃ BẮT ĐẦU GHI LOG",
+    "[09:40:20] T",
+    "\n[--- CHU KỲ XỬ LÝ 09:40:20 ---]\n[09:40:20] Đã đến thời điểm xử lý log\n[09:40:20] Destination: SIMULATED_SERVER\n[09:40:20] 7 events would be transmitted\n[09:40:20] Đã lưu vào outbox: log_20260827_094020.json\n",
+    "[09:40:20] r",
+    "[09:40:21] u",
+    "[09:40:21] n",
+    "[09:40:22] g",
+    "[09:40:27] S",
+    "\n[--- CHU KỲ XỬ LÝ 09:40:50 ---]\n[09:40:50] Đã đến thời điểm xử lý log\n[09:40:50] Destination: SIMULATED_SERVER\n[09:40:50] 13 events would be transmitted\n[09:40:50] Đã lưu vào outbox: log_20260827_094050.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:41:20 ---]\n[09:41:20] Đã đến thời điểm xử lý log\n[09:41:20] Destination: SIMULATED_SERVER\n[09:41:20] 14 events would be transmitted\n[09:41:20] Đã lưu vào outbox: log_20260827_094120.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:41:50 ---]\n[09:41:50] Đã đến thời điểm xử lý log\n[09:41:50] Destination: SIMULATED_SERVER\n[09:41:50] 15 events would be transmitted\n[09:41:50] Đã lưu vào outbox: log_20260827_094150.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:42:20 ---]\n[09:42:20] Đã đến thời điểm xử lý log\n[09:42:20] Destination: SIMULATED_SERVER\n[09:42:20] 16 events would be transmitted\n[09:42:20] Đã lưu vào outbox: log_20260827_094220.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:42:50 ---]\n[09:42:50] Đã đến thời điểm xử lý log\n[09:42:50] Destination: SIMULATED_SERVER\n[09:42:50] 17 events would be transmitted\n[09:42:50] Đã lưu vào outbox: log_20260827_094250.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:43:20 ---]\n[09:43:20] Đã đến thời điểm xử lý log\n[09:43:20] Destination: SIMULATED_SERVER\n[09:43:20] 18 events would be transmitted\n[09:43:20] Đã lưu vào outbox: log_20260827_094320.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:43:50 ---]\n[09:43:50] Đã đến thời điểm xử lý log\n[09:43:50] Destination: SIMULATED_SERVER\n[09:43:50] 19 events would be transmitted\n[09:43:50] Đã lưu vào outbox: log_20260827_094350.json\n",
+    "\n[--- CHU KỲ XỬ LÝ 09:44:20 ---]\n[09:44:20] Đã đến thời điểm xử lý log\n[09:44:20] Destination: SIMULATED_SERVER\n[09:44:20] 20 events would be transmitted\n[09:44:20] Đã lưu vào outbox: log_20260827_094420.json\n"
+  ],
+  "processed_at": "09:44:50"
+}

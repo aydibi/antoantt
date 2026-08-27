@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-08-27T10:01:39.456072",
+  "student_id": "SV001",
+  "event_count": 13,
+  "payload": [
+    "[10:00:52] ĐÃ BẮT ĐẦU GHI LOG",
+    "[10:00:58] t",
+    "[10:00:58] o",
+    "[10:00:58] i",
+    "[10:01:00] t",
+    "[10:01:00] r",
+    "[10:01:00] u",
+    "[10:01:01] n",
+    "[10:01:01] g",
+    "[10:01:01] d",
+    "[10:01:01] a",
+    "[10:01:01] y",
+    "\n[--- CHU KỲ XỬ LÝ 10:01:09 ---]\n[10:01:09] Đã đến thời điểm xử lý log\n[10:01:09] Destination: SIMULATED_SERVER\n[10:01:09] 12 events would be transmitted\n[10:01:09] Đã lưu vào outbox: log_20260827_100109.json\n"
+  ],
+  "processed_at": "10:01:39"
+}

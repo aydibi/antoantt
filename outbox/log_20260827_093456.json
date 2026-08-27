@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-08-27T09:34:56.575693",
+  "student_id": "SV001",
+  "event_count": 13,
+  "payload": [
+    "[09:34:49] ĐÃ BẮT ĐẦU GHI LOG",
+    "\n[--- CHU KỲ XỬ LÝ 09:34:50 ---]\n[09:34:50] Đã đến thời điểm xử lý log\n[09:34:50] Destination: SIMULATED_SERVER\n[09:34:50] 1 events would be transmitted\n[09:34:50] Đã lưu vào outbox: log_20260827_093450.json\n",
+    "[09:34:51] BACKSPACE",
+    "[09:34:51] BACKSPACE",
+    "[09:34:51] BACKSPACE",
+    "[09:34:51] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:52] BACKSPACE",
+    "[09:34:53] BACKSPACE"
+  ],
+  "processed_at": "09:34:56"
+}
